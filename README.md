@@ -1,17 +1,9 @@
 # 📺 WillTV — Sua TV, do seu jeito
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/WillTV-IPTV-00B8D9?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/WillTV-IPTV-00B8D9?style=for-the-badge\&logo=github\&logoColor=white)" alt="WillTV IPTV">   \<img src="[https://img.shields.io/badge/Lista-M3U-0078D4?style=for-the-badge](https://img.shields.io/badge/Lista-M3U-0078D4?style=for-the-badge)" alt="Lista M3U"> \</p>
+![WillTV](https://img.shields.io/badge/WillTV-IPTV-00B8D9?style=for-the-badge)
+![Lista M3U](https://img.shields.io/badge/Lista-M3U-0078D4?style=for-the-badge)
 
-\<p align="center">   Uma lista IPTV organizada para facilitar o acesso aos seus canais favoritos. \</p>
-
-\<p align="center">
-&#x20; \<a href="[https://raw.githubusercontent.com/WillAcris/Will-TV/refs/heads/main/willtv.m3u](https://raw.githubusercontent.com/WillAcris/Will-TV/refs/heads/main/willtv.m3u)">
-&#x20;   \<img src="[https://img.shields.io/badge/📥%20ADICIONAR%20LISTA-00B8D9?style=for-the-badge](https://img.shields.io/badge/📥%20ADICIONAR%20LISTA-00B8D9?style=for-the-badge)" alt="Adicionar lista">
-&#x20; \</a>
-&#x20; \<a href="[https://livepix.gg/willacris](https://livepix.gg/willacris)">
-&#x20;   \<img src="[https://img.shields.io/badge/💙%20APOIAR%20O%20PROJETO-0078D4?style=for-the-badge](https://img.shields.io/badge/💙%20APOIAR%20O%20PROJETO-0078D4?style=for-the-badge)" alt="Apoiar o projeto">
-&#x20; \</a>
-\</p>
+Uma lista IPTV organizada para facilitar o acesso aos seus canais favoritos.
 
 ---
 
@@ -27,11 +19,7 @@ Copie o endereço abaixo e cole no campo de URL da sua playlist.
 https://raw.githubusercontent.com/WillAcris/Will-TV/refs/heads/main/willtv.m3u
 ```
 
-\<p align="center">
-&#x20; \<a href="[https://raw.githubusercontent.com/WillAcris/Will-TV/refs/heads/main/willtv.m3u](https://raw.githubusercontent.com/WillAcris/Will-TV/refs/heads/main/willtv.m3u)">
-&#x20;   \<img src="[https://img.shields.io/badge/ABRIR%20LISTA-00B8D9?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/ABRIR%20LISTA-00B8D9?style=for-the-badge\&logo=github\&logoColor=white)" alt="Abrir lista">
-&#x20; \</a>
-\</p>
+**[📥 Clique aqui para abrir a lista M3U](https://raw.githubusercontent.com/WillAcris/Will-TV/refs/heads/main/willtv.m3u)**
 
 ### ⚙️ Como adicionar ao seu aplicativo
 
@@ -47,13 +35,13 @@ Pronto! Sua lista estará disponível no aplicativo.
 
 O link pode ser utilizado em aplicativos que aceitam listas M3U por URL, como:
 
-| Aplicativo       | Plataforma                                       |
-| ---------------- | ------------------------------------------------ |
-| IPTV Smarters    | Android, iOS e outras plataformas compatíveis    |
-| TiviMate         | Android TV                                       |
-| OTT Navigator    | Android e Android TV                             |
+| Aplicativo | Plataforma |
+|---|---|
+| IPTV Smarters | Android, iOS e outras plataformas compatíveis |
+| TiviMate | Android TV |
+| OTT Navigator | Android e Android TV |
 | VLC Media Player | Windows, Linux, macOS e dispositivos compatíveis |
-| Kodi             | Dispositivos compatíveis com o Kodi              |
+| Kodi | Dispositivos compatíveis com o Kodi |
 
 A disponibilidade dos recursos pode variar de acordo com o aplicativo e a plataforma.
 
@@ -77,8 +65,8 @@ O WillTV é uma lista IPTV gerada automaticamente a partir do catálogo do embed
 
 O projeto busca facilitar o acesso à lista, mantendo sua organização e compatibilidade com diferentes aplicativos.
 
-| Arquivo      | Descrição                                          |
-| ------------ | -------------------------------------------------- |
+| Arquivo | Descrição |
+|---|---|
 | `willtv.m3u` | Lista IPTV com 147 canais, logos, grupos e streams |
 
 ---
@@ -93,9 +81,9 @@ Sua contribuição ajuda a manter o projeto ativo e possibilita melhorias e atua
 
 ### 💰 Faça sua doação pelo LivePix
 
-\<p align="center">   \<a href="[https://livepix.gg/willacris](https://livepix.gg/willacris)">     \<img src="[https://img.shields.io/badge/💙%20DOAR%20PELO%20LIVEPIX-00B8D9?style=for-the-badge](https://img.shields.io/badge/💙%20DOAR%20PELO%20LIVEPIX-00B8D9?style=for-the-badge)" alt="Doar pelo LivePix">   \</a> \</p>
+[![Apoiar o projeto](https://img.shields.io/badge/💙%20APOIAR%20O%20PROJETO-00B8D9?style=for-the-badge)](https://livepix.gg/willacris)
 
-\<p align="center">   \<a href="[https://livepix.gg/willacris](https://livepix.gg/willacris)">livepix.gg/willacris\</a> \</p>
+**[Doar pelo LivePix](https://livepix.gg/willacris)**
 
 > 💡 As doações são voluntárias. O acesso à lista não depende de contribuição financeira.
 
@@ -114,21 +102,17 @@ Você pode contribuir:
 - 📱 Informando incompatibilidades com aplicativos.
 - 🚀 Propondo novas funcionalidades.
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/WillAcris/Will-TV/issues](https://github.com/WillAcris/Will-TV/issues)">
-&#x20;   \<img src="[https://img.shields.io/badge/ENVIAR%20SUGESTÃO-00B8D9?style=for-the-badge&logo=github](https://img.shields.io/badge/ENVIAR%20SUGESTÃO-00B8D9?style=for-the-badge\&logo=github)" alt="Enviar sugestão">
-&#x20; \</a>
-\</p>
+**[Enviar sugestão ou relatar problema](https://github.com/WillAcris/Will-TV/issues)**
 
 ---
 
 ## 📞 Contato
 
-| Canal                 | Acesso                                                       |
-| --------------------- | ------------------------------------------------------------ |
-| GitHub                | [WillAcris/Will-TV](https://github.com/WillAcris/Will-TV)    |
+| Canal | Acesso |
+|---|---|
+| GitHub | [WillAcris/Will-TV](https://github.com/WillAcris/Will-TV) |
 | Sugestões e problemas | [GitHub Issues](https://github.com/WillAcris/Will-TV/issues) |
-| Doações               | [LivePix](https://livepix.gg/willacris)                      |
+| Doações | [LivePix](https://livepix.gg/willacris) |
 
 ---
 
@@ -144,10 +128,6 @@ O projeto não garante disponibilidade permanente dos canais nem compatibilidade
 
 ---
 
-\<p align="center">
-&#x20; \<strong>Desenvolvido e mantido por WillAcris\</strong>
-\</p>
+**Desenvolvido e mantido por WillAcris.**
 
-\<p align="center">
-&#x20; ⭐ Se o WillTV foi útil para você, considere apoiar sua manutenção e compartilhar sugestões para ajudar na evolução do projeto.
-\</p>
+⭐ Se o WillTV foi útil para você, considere apoiar sua manutenção e compartilhar sugestões para ajudar na evolução do projeto.
