@@ -8,4 +8,4 @@ Uso pessoal. Divirta-se com responsabilidade.
 
 ## Arquivo
 
-- `embedtv.m3u` — 147 canais com logo, grupo e stream.
+- `willtv.m3u` — 147 canais com logo, grupo e stream.
