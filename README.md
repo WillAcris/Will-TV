@@ -1,11 +1,113 @@
-# WillTV — a TV que você sempre quis ter (sem precisar assinar 12 serviços)
+# WillTV — Sua TV, do seu jeito
 
-> "Canais para todos os gostos, inclusive aqueles que a operadora 'esqueceu' de oferecer."
-> Se alguém perguntar, você não viu nada. 😉
+Lista IPTV com canais organizados para facilitar o acesso aos seus conteúdos favoritos.
 
-Lista IPTV gerada automaticamente a partir do catálogo do embedtv.my.
-Uso pessoal. Divirta-se com responsabilidade.
+O WillTV disponibiliza uma lista M3U com canais, logos, grupos e streams, compatível com diversos aplicativos de IPTV.
 
-## Arquivo
+## Instale o WillTV
 
-- `willtv.m3u` — 147 canais com logo, grupo e stream.
+**Adicione a lista ao seu aplicativo de IPTV em poucos segundos.**
+
+Copie o endereço abaixo e cole no campo de URL da sua playlist.
+
+```text
+https://raw.githubusercontent.com/WillAcris/Will-TV/refs/heads/main/willtv.m3u
+```
+
+[Copiar link da lista](https://raw.githubusercontent.com/WillAcris/Will-TV/refs/heads/main/willtv.m3u)
+
+### Como adicionar ao seu aplicativo
+
+1. Abra seu aplicativo de IPTV.
+2. Selecione a opção de adicionar lista ou playlist.
+3. Escolha a opção de adicionar por URL ou endereço da Internet.
+4. Cole o link acima.
+5. Salve e aguarde o carregamento dos canais.
+
+Pronto! O WillTV estará disponível no seu aplicativo.
+
+### Aplicativos compatíveis
+
+O link pode ser utilizado em aplicativos que aceitam listas M3U por URL, como:
+
+- IPTV Smarters
+- TiviMate
+- OTT Navigator
+- VLC Media Player
+- Kodi, com suporte a playlists M3U
+
+Os nomes das opções podem variar de acordo com o aplicativo e a plataforma utilizada.
+
+## Atualizações automáticas
+
+O WillTV utiliza um link permanente para disponibilizar a versão mais recente da lista.
+
+Sempre que o arquivo for atualizado no GitHub, o mesmo endereço continuará funcionando.
+
+Para receber as atualizações, mantenha o link original cadastrado no aplicativo e utilize a opção de atualizar ou recarregar a playlist quando necessário.
+
+**Não é necessário baixar um novo arquivo a cada atualização.**
+
+## Sobre o projeto
+
+O WillTV é uma lista IPTV gerada automaticamente a partir do catálogo do embedtv.my.
+
+O projeto busca facilitar o acesso à lista, mantendo sua organização e compatibilidade com diferentes aplicativos.
+
+### Arquivo disponível
+
+| Arquivo | Descrição |
+|---|---|
+| `willtv.m3u` | Lista IPTV com 147 canais, logos, grupos e streams |
+
+## Apoie o projeto
+
+Manter o WillTV atualizado exige tempo e dedicação.
+
+Se você utiliza o projeto e deseja contribuir para sua continuidade, considere fazer uma doação.
+
+Sua contribuição ajuda a manter o projeto ativo e possibilita melhorias e atualizações futuras.
+
+### Como doar
+
+- **Pix:** [livepix.gg/willacris]
+
+As doações são voluntárias. O acesso à lista não depende de contribuição financeira.
+
+## Sugestões e melhorias
+
+Encontrou um canal indisponível ou tem alguma sugestão?
+
+Sua participação ajuda a melhorar o projeto.
+
+Você pode contribuir:
+
+- Relatando problemas com canais.
+- Sugerindo melhorias.
+- Informando incompatibilidades com aplicativos.
+- Propondo novas funcionalidades.
+
+Para enviar uma sugestão ou relatar um problema, utilize a aba Issues do GitHub.
+
+[Enviar sugestão ou relatar problema](https://github.com/WillAcris/Will-TV/issues)
+
+## Contato
+
+- **Repositório:** [WillAcris/Will-TV](https://github.com/WillAcris/Will-TV)
+- **Sugestões e problemas:** [GitHub Issues](https://github.com/WillAcris/Will-TV/issues)
+
+## Aviso importante
+
+O WillTV é um projeto independente de organização e disponibilização de listas IPTV.
+
+A disponibilidade dos canais depende das respectivas fontes, que podem sofrer alterações ou ficar temporariamente indisponíveis.
+
+Utilize apenas conteúdos e transmissões que você tenha autorização para acessar. A utilização da lista deve respeitar os direitos dos respectivos titulares e a legislação aplicável.
+
+O projeto não garante disponibilidade permanente dos canais nem compatibilidade com todos os aplicativos.
+
+---
+
+Desenvolvido e mantido por **WillAcris**.
+
+Se o WillTV foi útil para você, considere apoiar sua manutenção e compartilhar sugestões para ajudar na evolução do projeto.
