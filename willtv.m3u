@@ -159,8 +159,6 @@ https://e61ff09175b02682e33223ed6542f225.sv-nl-04-cloudfront-net.lat/stream/5f3d
 https://e61ff09175b02682e33223ed6542f225.sv-nl-04-cloudfront-net.lat/stream/e39523ef846cb112e30800693012ecd7/error.txt
 #EXTINF:-1 tvg-id="paramountplus2" tvg-name="Paramount Plus 2" tvg-logo="https://img.faz-o-eli.online/paramountplus.png" group-title="Esportes",Paramount Plus 2
 https://e61ff09175b02682e33223ed6542f225.sv-nl-04-cloudfront-net.lat/stream/13ca8466668ccb6b503c804401fe6344/error.txt
-#EXTINF:-1 tvg-id="playboy" tvg-name="Play Boy" tvg-logo="https://img.faz-o-eli.online/playboy.png" group-title="Geral",Play Boy
-https://e61ff09175b02682e33223ed6542f225.sv-nl-04-cloudfront-net.lat/stream/c5fde1c7968e441d25d7d9ca0ef746b3/error.txt
 #EXTINF:-1 tvg-id="premiere" tvg-name="Premiere 1" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 1
 https://e61ff09175b02682e33223ed6542f225.sv-nl-04-cloudfront-net.lat/stream/fe993b8e51c3430ac45c08442a930865/error.txt
 #EXTINF:-1 tvg-id="premiere2" tvg-name="Premiere 2" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 2
@@ -199,8 +197,7 @@ https://e61ff09175b02682e33223ed6542f225.sv-nl-04-cloudfront-net.lat/stream/f45a
 https://e61ff09175b02682e33223ed6542f225.sv-nl-04-cloudfront-net.lat/stream/3f2ea199211708be943f56661732a415/error.txt
 #EXTINF:-1 tvg-id="sbtsp" tvg-name="SBT SP" tvg-logo="https://img.faz-o-eli.online/sbt.png" group-title="Noticias",SBT SP
 https://e61ff09175b02682e33223ed6542f225.sv-nl-04-cloudfront-net.lat/stream/2e4311e422f568444e2ea32c0ab23acd/error.txt
-#EXTINF:-1 tvg-id="sexyhot" tvg-name="Sexy Hot" tvg-logo="https://img.faz-o-eli.online/Sexy.png" group-title="Geral",Sexy Hot
-https://e61ff09175b02682e33223ed6542f225.sv-nl-04-cloudfront-net.lat/stream/2d6be4141414ca6925a742e4ff2f7d0c/error.txt
+
 #EXTINF:-1 tvg-id="sonychannel" tvg-name="Sony Channel" tvg-logo="https://img.faz-o-eli.online/sonychannel.png" group-title="Filmes e Séries",Sony Channel
 https://e61ff09175b02682e33223ed6542f225.sv-nl-04-cloudfront-net.lat/stream/b96a7454b11b18bfdc52f7ede21a9b45/error.txt
 #EXTINF:-1 tvg-id="space" tvg-name="Space" tvg-logo="https://img.faz-o-eli.online/space.png" group-title="Filmes e Séries",Space
