@@ -113,7 +113,7 @@ http://offthesun.net:80/live/Q95xJg/7gkKXe/162696.m3u8
 http://offthesun.net:80/live/Q95xJg/7gkKXe/162791.m3u8
 #EXTINF:-1 tvg-id="TVGloboRiodeJaneiro.br" tvg-name="Globo RJ" tvg-logo="https://img.faz-o-eli.online/globorj.png" group-title="Abertos",Globo RJ
 http://offthesun.net:80/live/Q95xJg/7gkKXe/83459.m3u8
-#EXTINF:-1 tvg-id="globors" tvg-name="Globo RS" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="Abertos",Globo RS
+#EXTINF:-1 tvg-id="RBSTVPortoAlegre.br" tvg-name="Globo RS" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="Abertos",Globo RS
 http://offthesun.net:80/live/Q95xJg/7gkKXe/83462.m3u8
 #EXTINF:-1 tvg-id="TVGloboSaoPaulo.br" tvg-name="Globo SP" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="Abertos",Globo SP
 http://offthesun.net:80/live/Q95xJg/7gkKXe/83461.m3u8
