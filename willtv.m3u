@@ -298,10 +298,10 @@ https://fa4ea2f3d3bc91341cd229fad15e0488.sv-nl-04-cloudfront-net.lat/stream/9f90
 http://offthesun.net:80/live/Q95xJg/7gkKXe/132028.m3u8
 #EXTINF:-1 tvg-id="recordam" tvg-name="Record AM" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="Abertos",Record AM
 http://offthesun.net:80/live/Q95xJg/7gkKXe/83465.m3u8
-#EXTINF:-1 tvg-id="recordpa" tvg-name="Record PA" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="Abertos",Record PA
-http://offthesun.net:80/live/Q95xJg/7gkKXe/83469.m3u8
 #EXTINF:-1 tvg-id="recorddf" tvg-name="Record DF" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="Abertos",Record DF
 http://offthesun.net:80/live/Q95xJg/7gkKXe/157301.m3u8
+#EXTINF:-1 tvg-id="recordpa" tvg-name="Record PA" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="Abertos",Record PA
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83469.m3u8
 #EXTINF:-1 tvg-id="recordpe" tvg-name="Record PE" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="Abertos",Record PE
 http://offthesun.net:80/live/Q95xJg/7gkKXe/351583.m3u8
 #EXTINF:-1 tvg-id="sbtdf" tvg-name="SBT DF" tvg-logo="https://img.faz-o-eli.online/sbt.png" group-title="Noticias",SBT DF
