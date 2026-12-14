@@ -42,9 +42,9 @@ https://de003518256a670ccb88009e22e74c10.sv-nl-07-cloudfront-net.lat/stream/b6a1
 #EXTINF:-1 tvg-id="BandNews.br" tvg-name="Band News" tvg-logo="https://img.faz-o-eli.online/bandnews.png" group-title="Noticias",Band News
 https://de003518256a670ccb88009e22e74c10.sv-nl-07-cloudfront-net.lat/stream/df8ac6f36342985cfa8275a6a5f47a23/error.txt
 #EXTINF:-1 tvg-id="BandRio.br" tvg-name="Band RJ" tvg-logo="https://img.faz-o-eli.online/band.png" group-title="Abertos",Band RJ
-https://9ebf0b4052748b425384ed021a143203.sv-nl-07-cloudfront-net.lat/stream/bd7bbd2b0a90b8269518c1d7920fbb57/error.txt
+https://offthesun.net/live/Q95xJg/7gkKXe/147443.m3u8
 #EXTINF:-1 tvg-id="BandPaulista.br" tvg-name="Band SP" tvg-logo="https://img.faz-o-eli.online/band.png" group-title="Abertos",Band SP
-https://9ebf0b4052748b425384ed021a143203.sv-nl-07-cloudfront-net.lat/stream/4935c60cd83db324b52914bc4b7d183e/error.txt
+https://offthesun.net/live/Q95xJg/7gkKXe/147443.m3u8
 #EXTINF:-1 tvg-id="BandSports.br" tvg-name="Band Sports" tvg-logo="https://img.faz-o-eli.online/bandsports.png" group-title="Esportes",Band Sports
 https://de003518256a670ccb88009e22e74c10.sv-nl-07-cloudfront-net.lat/stream/a22f39bce596b25aaa7aa1abadfc2c24/error.txt
 #EXTINF:-1 tvg-id="TVCancaoNova.br" tvg-name="Canção Nova" tvg-logo="https://img.faz-o-eli.online/cancaonova.png" group-title="Variedades",Canção Nova
@@ -62,11 +62,11 @@ https://de003518256a670ccb88009e22e74c10.sv-nl-07-cloudfront-net.lat/stream/86fa
 #EXTINF:-1 tvg-id="Cinemax.br" tvg-name="Cinemax" tvg-logo="https://img.faz-o-eli.online/cinemax.png" group-title="Filmes e Séries",Cinemax
 https://de003518256a670ccb88009e22e74c10.sv-nl-07-cloudfront-net.lat/stream/f33f90f54ee7447527afb1533838129c/error.txt
 #EXTINF:-1 tvg-id="CNNBrasil.br" tvg-name="CNN Brasil" tvg-logo="https://img.faz-o-eli.online/cnnbrasil.png" group-title="Noticias",CNN Brasil
-https://9ebf0b4052748b425384ed021a143203.sv-nl-07-cloudfront-net.lat/stream/272f6ad5cd2c86b8a2ec336953fdb080/error.txt
+https://offthesun.net/live/Q95xJg/7gkKXe/83306.m3u8
 #EXTINF:-1 tvg-id="Combate.br" tvg-name="Combate" tvg-logo="https://img.faz-o-eli.online/combate.png" group-title="Esportes",Combate
 https://de003518256a670ccb88009e22e74c10.sv-nl-07-cloudfront-net.lat/stream/74310afd28f24178b133eafae1b06403/error.txt
 #EXTINF:-1 tvg-id="TVCultura.br" tvg-name="Cultura" tvg-logo="https://img.faz-o-eli.online/cultura.png" group-title="Abertos",Cultura
-https://9ebf0b4052748b425384ed021a143203.sv-nl-07-cloudfront-net.lat/stream/7799429e7428212d41fbe5348696d648/error.txt
+https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.br" tvg-name="Discovery Channel" tvg-logo="https://img.faz-o-eli.online/discoverychannel.png" group-title="Documentarios",Discovery Channel
 https://de003518256a670ccb88009e22e74c10.sv-nl-07-cloudfront-net.lat/stream/cc4c4fe3e0784bfeaea2741ebe14c284/error.txt
 #EXTINF:-1 tvg-id="DiscoveryHomeHealth.br" tvg-name="Discovery H&H" tvg-logo="https://img.faz-o-eli.online/discoveryhh.png" group-title="Documentarios",Discovery H&H
@@ -104,33 +104,33 @@ https://de003518256a670ccb88009e22e74c10.sv-nl-07-cloudfront-net.lat/stream/6a0a
 #EXTINF:-1 tvg-id="FoodNetwork.br" tvg-name="Food Network" tvg-logo="https://img.faz-o-eli.online/foodnetwork.png" group-title="Variedades",Food Network
 https://de003518256a670ccb88009e22e74c10.sv-nl-07-cloudfront-net.lat/stream/4535353334af3ae803566b5989be6f67/error.txt
 #EXTINF:-1 tvg-id="RedeAmazonicaManaus.br" tvg-name="Globo AM" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="Abertos",Globo AM
-https://9ebf0b4052748b425384ed021a143203.sv-nl-07-cloudfront-net.lat/stream/ca027b2ee0883635546b462c080ffd29/error.txt
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83497.m3u8
 #EXTINF:-1 tvg-id="globoba" tvg-name="Globo BA" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="Abertos",Globo BA
-https://9ebf0b4052748b425384ed021a143203.sv-nl-07-cloudfront-net.lat/stream/eba454f6aab58f5c515e72ca5bfe2335/error.txt
+http://offthesun.net:80/live/Q95xJg/7gkKXe/132028.m3u8
 #EXTINF:-1 tvg-id="GloboTvVerdesMaresFortaleza.br" tvg-name="Globo CE" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="Abertos",Globo CE
-https://9ebf0b4052748b425384ed021a143203.sv-nl-07-cloudfront-net.lat/stream/1ac464b81d3d377e239d86bfa9ec294c/error.txt
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83507.m3u8
 #EXTINF:-1 tvg-id="TVGloboBrasilia.br" tvg-name="Globo DF" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="Abertos",Globo DF
-https://9ebf0b4052748b425384ed021a143203.sv-nl-07-cloudfront-net.lat/stream/418dd9abb9a8fe628c2dbf60827570e1/error.txt
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83455.m3u8
 #EXTINF:-1 tvg-id="GloboTvGazeteVitoria.br" tvg-name="Globo ES" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="Abertos",Globo ES
-https://9ebf0b4052748b425384ed021a143203.sv-nl-07-cloudfront-net.lat/stream/487226a2d2b1f14d3af83356d637afee/error.txt
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162686.m3u8
 #EXTINF:-1 tvg-id="GloboTvAnhanguera.br" tvg-name="Globo GO" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="Abertos",Globo GO
-https://9ebf0b4052748b425384ed021a143203.sv-nl-07-cloudfront-net.lat/stream/64055a926cff58cfbd40dd9c0ee8bc84/error.txt
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83270.m3u8
 #EXTINF:-1 tvg-id="TVGloboMinas.br" tvg-name="Globo MG" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="Abertos",Globo MG
-https://9ebf0b4052748b425384ed021a143203.sv-nl-07-cloudfront-net.lat/stream/9190c6de279298afb5a7d264dfd6cc1c/error.txt
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83491.m3u8
 #EXTINF:-1 tvg-id="GloboNews.br" tvg-name="Globo News" tvg-logo="https://img.faz-o-eli.online/globonews.png" group-title="Noticias",Globo News
 https://de003518256a670ccb88009e22e74c10.sv-nl-07-cloudfront-net.lat/stream/1fa8af0b986f51e1f2b8f2f259c81d77/error.txt
 #EXTINF:-1 tvg-id="GloboplayNovelas.br" tvg-name="Globo Novelas" tvg-logo="https://img.faz-o-eli.online/globonovelas.png" group-title="Abertos",Globo Novelas
 https://de003518256a670ccb88009e22e74c10.sv-nl-07-cloudfront-net.lat/stream/225f54acc8c5cfed98579eca7cbdf2d7/error.txt
 #EXTINF:-1 tvg-id="GloboTvParaiba.br" tvg-name="Globo PB" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="Abertos",Globo PB
-https://9ebf0b4052748b425384ed021a143203.sv-nl-07-cloudfront-net.lat/stream/0b1cf4a52dbc17dcb464244da6456fa7/error.txt
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162696.m3u8
 #EXTINF:-1 tvg-id="TVGloboNordeste.br" tvg-name="Globo PE" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="Abertos",Globo PE
-https://9ebf0b4052748b425384ed021a143203.sv-nl-07-cloudfront-net.lat/stream/4c09a6bc3f1b67fc5e07e5e471f7937f/error.txt
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162791.m3u8
 #EXTINF:-1 tvg-id="TVGloboRiodeJaneiro.br" tvg-name="Globo RJ" tvg-logo="https://img.faz-o-eli.online/globorj.png" group-title="Abertos",Globo RJ
-https://9ebf0b4052748b425384ed021a143203.sv-nl-07-cloudfront-net.lat/stream/fdf7dc0c8a38fbef5ec8b47315cf0eff/error.txt
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83459.m3u8
 #EXTINF:-1 tvg-id="RBSTVPortoAlegre.br" tvg-name="Globo RS" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="Abertos",Globo RS
-https://9ebf0b4052748b425384ed021a143203.sv-nl-07-cloudfront-net.lat/stream/469e7182f787640b7d25550201381820/error.txt
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83462.m3u8
 #EXTINF:-1 tvg-id="TVGloboSaoPaulo.br" tvg-name="Globo SP" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="Abertos",Globo SP
-https://9ebf0b4052748b425384ed021a143203.sv-nl-07-cloudfront-net.lat/stream/483d299a0ad5dbbfa3b1b23dc0456d7f/error.txt
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83461.m3u8
 #EXTINF:-1 tvg-id="Gloob.br" tvg-name="Gloob" tvg-logo="https://img.faz-o-eli.online/gloob.png" group-title="Infantil",Gloob
 https://de003518256a670ccb88009e22e74c10.sv-nl-07-cloudfront-net.lat/stream/3ec72c66c0e74cce13192c48625968a8/error.txt
 #EXTINF:-1 tvg-id="GNT.br" tvg-name="GNT" tvg-logo="https://img.faz-o-eli.online/gnt.png" group-title="Filmes e Séries",GNT
@@ -226,29 +226,29 @@ https://de003518256a670ccb88009e22e74c10.sv-nl-07-cloudfront-net.lat/stream/66d0
 #EXTINF:-1 tvg-id="pt_sportv7" tvg-name="PT - Sporttv 7" tvg-logo="https://img.faz-o-eli.online/sportv.png" group-title="Portugal",PT - Sporttv 7
 https://de003518256a670ccb88009e22e74c10.sv-nl-07-cloudfront-net.lat/stream/4b78595aa6b52d78776811f87b564c8c/error.txt
 #EXTINF:-1 tvg-id="recordam" tvg-name="Record AM" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="Abertos",Record AM
-https://9ebf0b4052748b425384ed021a143203.sv-nl-07-cloudfront-net.lat/stream/d4e1734500cdc9affd9ac062aac5022b/error.txt
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83465.m3u8
 #EXTINF:-1 tvg-id="recorddf" tvg-name="Record DF" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="Abertos",Record DF
-https://9ebf0b4052748b425384ed021a143203.sv-nl-07-cloudfront-net.lat/stream/09905e1f5fb7c57cab9d7455127b44bb/error.txt
+http://offthesun.net:80/live/Q95xJg/7gkKXe/157301.m3u8
 #EXTINF:-1 tvg-id="RecordTVGoias.br" tvg-name="Record GO" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="Abertos",Record GO
-https://9ebf0b4052748b425384ed021a143203.sv-nl-07-cloudfront-net.lat/stream/578db8ee0908983872ad027784a78513/error.txt
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83252.m3u8
 #EXTINF:-1 tvg-id="RecordTVMinas.br" tvg-name="Record MG" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="Abertos",Record MG
-https://9ebf0b4052748b425384ed021a143203.sv-nl-07-cloudfront-net.lat/stream/841766acd0a90768eb5b4122b39af8a2/error.txt
+http://offthesun.net:80/live/Q95xJg/7gkKXe/169517.m3u8
 #EXTINF:-1 tvg-id="recordpa" tvg-name="Record PA" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="Abertos",Record PA
-https://9ebf0b4052748b425384ed021a143203.sv-nl-07-cloudfront-net.lat/stream/0416c4d08402c85b7221879f87912d0e/error.txt
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83469.m3u8
 #EXTINF:-1 tvg-id="recordpe" tvg-name="Record PE" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="Abertos",Record PE
-https://9ebf0b4052748b425384ed021a143203.sv-nl-07-cloudfront-net.lat/stream/e238401237e5f9816175c5eed6c04bc5/error.txt
+http://offthesun.net:80/live/Q95xJg/7gkKXe/351583.m3u8
 #EXTINF:-1 tvg-id="RecordTVRio.br" tvg-name="Record RJ" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="Abertos",Record RJ
-https://9ebf0b4052748b425384ed021a143203.sv-nl-07-cloudfront-net.lat/stream/f61de1d53fe5e1f71e7e6cb72e39e5ce/error.txt
+http://offthesun.net:80/live/Q95xJg/7gkKXe/157157.m3u8
 #EXTINF:-1 tvg-id="RecordTVPaulista.br" tvg-name="Record SP" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="Abertos",Record SP
-https://9ebf0b4052748b425384ed021a143203.sv-nl-07-cloudfront-net.lat/stream/54f7eb75f90f144258d1ab6eddee6e7f/error.txt
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83468.m3u8
 #EXTINF:-1 tvg-id="RedeVida.br" tvg-name="Rede Vida" tvg-logo="https://img.faz-o-eli.online/redevida.png" group-title="Variedades",Rede Vida
 https://de003518256a670ccb88009e22e74c10.sv-nl-07-cloudfront-net.lat/stream/f3e4db91f77b6919821ebd5166e704ca/error.txt
 #EXTINF:-1 tvg-id="sbtdf" tvg-name="SBT DF" tvg-logo="https://img.faz-o-eli.online/sbt.png" group-title="Noticias",SBT DF
-https://9ebf0b4052748b425384ed021a143203.sv-nl-07-cloudfront-net.lat/stream/fc56e55c503c56ca4af8482350a450c2/error.txt
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83474.m3u8
 #EXTINF:-1 tvg-id="SbtRj.br" tvg-name="SBT RJ" tvg-logo="https://img.faz-o-eli.online/sbt.png" group-title="Noticias",SBT RJ
-https://9ebf0b4052748b425384ed021a143203.sv-nl-07-cloudfront-net.lat/stream/d5a828dc1904cd547c4a7820134bd35f/error.txt
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83513.m3u8
 #EXTINF:-1 tvg-id="SBTNacional.br" tvg-name="SBT SP" tvg-logo="https://img.faz-o-eli.online/sbt.png" group-title="Noticias",SBT SP
-https://9ebf0b4052748b425384ed021a143203.sv-nl-07-cloudfront-net.lat/stream/91f5aae5d801b050786c8d51a6a9601c/error.txt
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83476.m3u8
 #EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" tvg-logo="https://img.faz-o-eli.online/sonychannel.png" group-title="Filmes e Séries",Sony Channel
 https://de003518256a670ccb88009e22e74c10.sv-nl-07-cloudfront-net.lat/stream/cc50acd5b3ddc076bcec24c7085e8219/error.txt
 #EXTINF:-1 tvg-id="Space.br" tvg-name="Space" tvg-logo="https://img.faz-o-eli.online/space.png" group-title="Filmes e Séries",Space
