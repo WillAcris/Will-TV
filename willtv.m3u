@@ -104,7 +104,7 @@ https://0690a26e296bed4ee5cc2243f23a81c0.sv-nl-07-cloudfront-net.lat/stream/18a4
 #EXTINF:-1 tvg-id="FoodNetwork.br" tvg-name="Food Network" tvg-logo="https://img.faz-o-eli.online/foodnetwork.png" group-title="Variedades",Food Network
 https://0690a26e296bed4ee5cc2243f23a81c0.sv-nl-07-cloudfront-net.lat/stream/3e7a74d705929b00a40fb642a0a46cd3/error.txt
 #EXTINF:-1 tvg-id="RedeAmazonicaManaus.br" tvg-name="Globo AM" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="Abertos",Globo AM
-http://offthesun.net:80/live/Q95xJg/7gkKXe/83497.m3u8
+https://live-01.edge-tim-mao-am.video.globo.com/j/eyJhbGciOiJSUzUxMiIsImtpZCI6IjEiLCJ0eXAiOiJKV1QifQ.eyJjb3VudHJ5X2NvZGUiOiJCUiIsImRvbWFpbiI6ImxpdmUtMDEuZWRnZS10aW0tbWFvLWFtLnZpZGVvLmdsb2JvLmNvbSIsImV4cCI6MTc5NzY1MzEzNiwiaWF0IjoxNzk3NjMxNTM2LCJpc3MiOiJwbGF5YmFjay1hcGktcHJvZC1nY3AiLCJvd25lciI6ImUzYTA3NGQxLTRlMzktNDBjZC04NjA3LTI3NDM4NTI1MGM1ZCIsInBhdGgiOiIvbGl2ZS9mKGk9MikvZ2xvYm8tbWFuL3BsYXlsaXN0Lm0zdTgifQ.CUwQ3Gj-4cCo0bKXg_NY3ORvRseRiF0VD2TVXlEP1BD5gDJO_8EXpnje3txcAWZuOmi0FJQPPa4-q-Qg_rbtieuSte_YHckP9fOQxHobgnhxHI8Bzlmx5fHhdTca_iySD7v1waG-0cU7WJ8xNe_T3ULORpeKOrgsWA51w__OEuYu6bIb1h-DzWXUMLY1ZA36ApSSOBcN24xgFptioNvHENMnYPN3s53F3hPdqJsrCCA2mbTyut57EoiHfjAXsnek2KxKBxoHVE4Lur_ajnSR2c8yeWbpRNYAm-anVlyl5il0hzE5jubp3sFlybHKEfpPxhnudhdudvIfm0su1m1B4w/live/f(i=2)/globo-man/playlist.m3u8
 #EXTINF:-1 tvg-id="globoba" tvg-name="Globo BA" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="Abertos",Globo BA
 http://offthesun.net:80/live/Q95xJg/7gkKXe/132028.m3u8
 #EXTINF:-1 tvg-id="GloboTvVerdesMaresFortaleza.br" tvg-name="Globo CE" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="Abertos",Globo CE
